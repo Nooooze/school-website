@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <img src="logo.png" alt="Schul-Logo" class="logo">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horst-Schlämmer-Gedächtnis-Gymnasium</title>
+    <link rel="stylesheet" href="Website.css">
+</head>
+<body>
+<header>
+    <h1>Horst-Schlämmer-Gedächtnis-Gymnasium</h1>
+    <nav>
+        <ul>
+            <li><a href="mathe_en.html">Mathematics</a></li>
+            <li><a href="deutsch_en.html">German</a></li>
+            <li><a href="englisch_en.html">English</a></li>
+        </ul>
+    </nav>
+    <form action="index.html" method="get">
+        <button type="submit">Switch to German</button> <!-- Button zurück zu Deutsch -->
+    </form>
+</header>
+<main>
+    <h2>Welcome!</h2>
+    <p>Select a subject to access the worksheets and materials.</p>
+
+    <h3>Teacher Login</h3>
+    <form action="teacher-login.html" method="POST"> <!-- Adjust action as needed -->
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+
+        <button type="submit">Log In</button>
+    </form>
+
+</main>
+<footer>
+    <p>&copy; 2024 Horst-Schlämmer-Gedächtnis-Gymnasium</p>
+</footer>
+</body>
+</html>
