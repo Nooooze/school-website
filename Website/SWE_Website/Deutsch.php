@@ -54,7 +54,6 @@ $exerciseLinks = [
     <title><?php echo $titles[$language]; ?></title>
     <link rel="stylesheet" href="Website.css">
     <style>
-        main {
             /* Main content */
             main {
                 flex: 1;
@@ -76,7 +75,6 @@ $exerciseLinks = [
                 width: 100%;
                 text-align: center;
             }
-
     </style>
 </head>
 <body style="text-align: center">
