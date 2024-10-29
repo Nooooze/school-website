@@ -1,0 +1,280 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5F3F5; /* Heller Hintergrund */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header und Navigation */
+header {
+    background-color: #1B264F; /* Dunkles Blau */
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.logo {
+    width: 125px;
+    height: auto;
+    position: absolute;
+    top: 5px;
+    left: 5px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #576CA8; /* Helles Blau */
+    border-radius: 5px;
+    border: 2px solid #274690; /* Rahmenfarbe */
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Schattierung */
+}
+
+nav a:hover {
+    background-color: #576CA8; /* Gelb bei Hover */
+    color: #1B264F; /* Dunkles Blau bei Hover */
+    transform: scale(1.05); /* Vergrößerungseffekt */
+}
+
+/* Hauptinhalte */
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* Main content */
+
+h2, h3 {
+    color: #1B264F; /* Dunkles Blau */
+}
+
+/* Übungsblätter */
+.uebungsblaetter {
+    list-style-type: none;
+    padding: 0;
+}
+
+.uebungsblaetter li {
+    margin: 10px 0;
+}
+
+.uebungsblaetter li a {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #576CA8; /* Gelb */
+    color: white; /* Dunkles Blau */
+    text-decoration: none;
+    border: 2px solid #274690; /* Rahmenfarbe */
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Schattierung */
+}
+
+.uebungsblaetter li a:hover {
+    background-color: #EA581E; /* Helles Blau bei Hover */
+    color: #1B264F; /* Textfarbe bei Hover */
+    transform: scale(1.05); /* Vergrößerungseffekt */
+}
+
+
+.bilder li a {
+    display: inline-block;
+    padding: 5px 5px;
+    background-color: #1B264F; /* Hellblau */
+    color: #1B264F; /* Dunkles Blau */
+    text-decoration: none;
+    border: 2px solid #274690; /* Rahmenfarbe */
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Schattierung */
+}
+
+.bilder li a:hover {
+    background-color: #EA581E; /* Helles Blau bei Hover */
+    color: white; /* Textfarbe bei Hover */
+    transform: scale(1.05); /* Vergrößerungseffekt */
+}
+
+.bilder {
+    list-style-type: none;
+    padding: 0;
+}
+
+.bilder li {
+    float: left;
+    margin: 50px;
+}
+
+.Anordnung ul{
+    display: inline;
+    margin:auto;
+}
+
+/* Lehrer-Login Formular */
+.login-form {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 2px solid #1B264F;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.login-form h3 {
+    text-align: center;
+    color: #1B264F;
+}
+
+.login-form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #1B264F;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+    border-color: #576CA8;
+    outline: none;
+}
+
+.login-form button[type="submit"] {
+    width: 100%;
+    padding: 10px 0;
+    background-color: #576CA8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 15px;
+}
+
+.login-form button[type="submit"]:hover {
+    background-color: #1B264F;
+    transform: scale(1.05);
+}
+
+.login-form button[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #1B264F;
+    color: white;
+}
+
+/* Sprachumschaltung */
+.german {
+    display: block;
+}
+.english {
+    display: none;
+}
+
+body.show-english .english {
+    display: block;
+}
+body.show-english .german {
+    display: none;
+}
+
+.btn {
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #576CA8;
+    color: white;
+    border: 2px solid #1B264F;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+    background-color: #1B264F;
+    transform: scale(1.05);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.input-field {
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+    transition: border-color 0.3s;
+}
+
+.input-field:focus {
+    border-color: #576CA8;
+    outline: none;
+}
+
+.language-switch-button {
+    background-color: #1B264F;
+    color: white;
+    border: 2px solid #274690;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.language-switch-button img {
+    margin-right: 8px;
+    height: 16px;
+}
+
+.language-switch-button:hover {
+    background-color: #576CA8;
+    transform: scale(1.05);
+}
